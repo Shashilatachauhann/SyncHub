@@ -4,10 +4,6 @@ import { createSocket } from "../services/socket";
 const CODE_THROTTLE_MS = 125; // ~8 updates / second
 const TYPING_STOP_MS = 1000;
 
-// All real-time room logic (socket connection, code/language sync, chat, presence).
-// The page passes `handlers` (onJoined, onRemoteCode, onLanguage, onMessage,
-// onUserJoined, onRoomDeleted, onKicked); they are read through a ref so they
-// never cause a reconnect.
 const useRoomSocket = ({ roomId, enabled, handlers }) => {
   const [connected, setConnected] = useState(false);
   const [roomReady, setRoomReady] = useState(false);

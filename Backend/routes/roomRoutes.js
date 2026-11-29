@@ -13,7 +13,6 @@ const {
   saveRoomForEveryone,
 } = require("../controllers/roomController");
 
-// All routes below require authentication
 router.use(protect);
 
 router.post("/", createRoom);

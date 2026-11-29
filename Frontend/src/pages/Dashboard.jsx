@@ -41,7 +41,7 @@ const Dashboard = () => {
   const [search, setSearch] = useState("");
   const [mobileNav, setMobileNav] = useState(false);
 
-  // { type: "deleteRoom" | "leaveRoom" | "deleteSnippet", item }
+  
   const [confirm, setConfirm] = useState(null);
   const [confirmBusy, setConfirmBusy] = useState(false);
 
@@ -63,7 +63,7 @@ const Dashboard = () => {
   }, []);
 
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect
+  
     fetchDashboardData();
   }, [fetchDashboardData]);
 
@@ -93,7 +93,7 @@ const Dashboard = () => {
     }
   };
 
-  // The chosen language travels in the URL, so the editor opens in that language
+
   const handleCreateSnippet = (e) => {
     e.preventDefault();
     const name = snippetName.trim();
